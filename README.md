@@ -55,7 +55,7 @@ BankingSystem/
 
 <ol>
   <li>Clone this repository:
-    <pre><code>git clone https://github.com/yourusername/BudgetMaster.git</code></pre>
+    <pre><code>git clone https://github.com/morakib321/BudgetMaster.git</code></pre>
   </li>
   <li>Open the project in your preferred Java IDE (IntelliJ, Eclipse, VS Code, etc.)</li>
   <li>Run the <code>BudgetMaster.java</code> file</li>
